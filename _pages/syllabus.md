@@ -66,13 +66,13 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Aflafla1, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Iterative_development_model.svg"><img width="100%" alt="Iterative development model" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Iterative_development_model.svg/512px-Iterative_development_model.svg.png"></a>
+            <a title="Aflafla1, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Iterative_development_model.svg"><img width="100%" alt="Iterative development model" src="https://upload.wikimedia.org/wikipedia/commons/3/39/Iterative_development_model.svg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Trashtoy, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:UML_class_diagram_example.svg"><img width="100%" alt="UML class diagram example" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/UML_class_diagram_example.svg/512px-UML_class_diagram_example.svg.png"></a>
+            <a title="Trashtoy, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:UML_class_diagram_example.svg"><img width="100%" alt="UML class diagram example" src="https://upload.wikimedia.org/wikipedia/commons/3/34/UML_class_diagram_example.svg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Ayalshi, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Agile_testing_process_by_ayal_shimoni.png"><img width="100%" alt="Agile testing process by ayal shimoni" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Agile_testing_process_by_ayal_shimoni.png/512px-Agile_testing_process_by_ayal_shimoni.png"></a>
+            <a title="Ayalshi, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Agile_testing_process_by_ayal_shimoni.png"><img width="100%" alt="Agile testing process by ayal shimoni" src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Agile_testing_process_by_ayal_shimoni.png"></a>
         </div>
     </div>
     </div>
@@ -287,7 +287,7 @@ schedule:
     link: "./files/software-architecture/software-architecture.pdf"
     readings:
       - rtitle: "Re-Engineering a Reverse Engineering Portal to a Distributed SOA by William M. Mongan"
-        rlink: "https://www.cs.drexel.edu/~spiros/papers/ICPC08.pdf"
+        rlink: "https://web.archive.org/web/20210927023306/https://www.cs.drexel.edu/~spiros/papers/ICPC08.pdf"
   - week: "5"
     date: "0"
     title: "UML Class Diagrams"
@@ -311,8 +311,8 @@ schedule:
     readings:
       - rtitle: "On the Use of Radio Frequency Identification for Continuous Biomedical Monitoring by William M. Mongan"
         rlink: "https://dl.acm.org/doi/pdf/10.1145/3054977.3055002?download=true"
-      - rtitle: "Python Flask Database Example"
-        rlink: "https://replit.com/@BillJr99/FlaskDBDemo#main.py"
+      - rtitle: "Python Flask Database Example (link no longer available)"
+        rlink: false
   - week: "5"
     date: "1"
     title: "Software Design: Design Patterns"
@@ -351,10 +351,10 @@ schedule:
     readings:
       - rtitle: "Software Testing"
         rlink: "https://ocw.mit.edu/ans7870/6/6.005/s16/classes/03-testing/"
-      - rtitle: "Python Test Cases and Github Workflows"
-        rlink: "https://replit.com/@BillJr99/GithubWorkflowPythonTestExample#main.py"
-      - rtitle: "Python Test Cases and Code Coverage"
-        rlink: "https://replit.com/@BillJr99/PyTestingAndCoverage"
+      - rtitle: "Python Test Cases and Github Workflows (link no longer available)"
+        rlink: false
+      - rtitle: "Python Test Cases and Code Coverage (link no longer available)"
+        rlink: false
   - week: "6"
     date: "2"
     title: "Software Testing: Unit Testing (white box) and Output Testing (black box)"  

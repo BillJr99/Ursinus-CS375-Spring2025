@@ -21,10 +21,10 @@ info:
         - How do we ensure that each box appears in a dynamically-sized grid?
         - How do we intercept a fetch and serve the content locally, serving as a cache?
         - Load the web page in a Chrome browser on your mobile device, if you have one.  From the Chrome menu, you can add the app to your home screen.  Try changing the navigation color and the home screen icon.
-      embed: <iframe height="800px" width="100%" src="https://repl.it/@BillJr99/pwa-example-static-linkclass?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+      embed: "(Replit embed no longer available)"
     - model: |
       title: A Dynamic PWA Using a Backend Web Service
-      embed: <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/pwa-example-dynamic?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe><br /><br /><iframe height="400px" width="100%" src="https://repl.it/@BillJr99/pwa-example-server?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>          
+      embed: "(Replit embed no longer available)"
       questions:
         - "In <code>script.js</code>, where has the <code>courses</code> array gone?"
         - How has the service worker changed to intercept fetches and forward them to the web server if they are remote data calls?
@@ -32,7 +32,7 @@ info:
     - model: |
         <iframe width="560" height="315" src="https://www.youtube.com/embed/wuzV9P8geDg" title="YouTube video player" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       title: "Application Graphical User Interface (GUI) with Python"
-      embed: <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/GUIExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>
+      embed: "(Replit embed no longer available)"
       questions:
         - "In your own words, what is a callback function?"
         - "Design a GUI using <code>pygubu-designer</code> with an input and a display element, and connect them with a callback."

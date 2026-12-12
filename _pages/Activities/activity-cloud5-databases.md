@@ -44,7 +44,7 @@ info:
             </table>      
           </div>
       title: Relational Databases
-      embed: <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/MySQLExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>        
+      embed: "(Replit embed no longer available)"
       questions:
         - Draw a flow chart of the function calls in the program below.
     - model: |
@@ -161,9 +161,9 @@ info:
         - What is the problem being demonstrated here?  How might you write a program that is vulnerable to this type of attack?
         - "What can we do to prevent this?  The solution is <a href=\"https://www.veracode.com/blog/secure-development/how-prevent-sql-injection-nodejs\">provided automatically by a node.js library</a>, which you should use when concatenating user input to executable code."
     - model: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/MySQLExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>  
+        (Replit embed no longer available)
       title: node.js Promises, Revisited
-      embed: <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/MySQLPromiseExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe><br /><iframe height="400px" width="100%" src="https://repl.it/@BillJr99/MySQLAwaitExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>
+      embed: "(Replit embed no longer available)"
       questions:
         - In the first example, why is the code hard to follow?
         - "If you put a <code>process.exit()</code>statement at the bottom of the first example, what do you think would happen?"
@@ -171,7 +171,7 @@ info:
         - "What are the advantages and disadvantages of the <code>await</code> statements in the third example?"     
     - model: See the Example Below
       title: RESTful Services with a Database Backend    
-      embed: <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/ExpressMySQLExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>
+      embed: "(Replit embed no longer available)"
 
   additional_reading:
     - link: https://dbdiagram.io/home

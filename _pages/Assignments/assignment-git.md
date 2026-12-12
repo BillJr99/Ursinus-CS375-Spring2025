@@ -45,7 +45,7 @@ Once the key is created, you can copy the public key text and paste it on the Gi
 
 ![Uploading an SSH Public Key to GitHub for Authentication](../images/github/add-ssh-key-github.gif)
 
-If you are using [TortoiseGit](https://tortoisegit.org/), you can use a tool to manage your SSH keys from Windows.  See [this article](https://help.cloudforge.com/hc/en-us/articles/215243143-Configure-TortoiseGIT-client-to-work-with-SSH-keys-on-Windows) for details.
+If you are using [TortoiseGit](https://tortoisegit.org/), you can use a tool to manage your SSH keys from Windows.  See [this article](https://web.archive.org/web/20210301001842/https://help.cloudforge.com/hc/en-us/articles/215243143-Configure-TortoiseGIT-client-to-work-with-SSH-keys-on-Windows) for details.
 
 The video below demonstrates how to create and add your ssh key to your github account.
 
@@ -152,4 +152,4 @@ Alternatively, you can type `git checkout --theirs` to use the server copy and o
 3. Create a branch, make some edits, and merge the branch.
 4. Create a conflict, resolve it, and check in the resolved file.
 5. Share the repository with the instructor, who can verify your work using your git commit history.  Submit the git ssh link.
-6. Create a branch in your repository called gh-pages, and add a file called index.md.  Put some text into that file, commit and push it.  In the settings for your repository, enable github pages, and go to https://your-git-username.github.io/your-github-repository-name.  You should see your content!
+6. Create a branch in your repository called gh-pages, and add a file called index.md.  Put some text into that file, commit and push it.  In the settings for your repository, enable github pages, and go to `https://your-git-username.github.io/your-github-repository-name` (your GitHub Pages URL).  You should see your content!
