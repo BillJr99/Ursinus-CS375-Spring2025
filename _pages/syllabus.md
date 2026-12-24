@@ -311,7 +311,7 @@ schedule:
     readings:
       - rtitle: "On the Use of Radio Frequency Identification for Continuous Biomedical Monitoring by William M. Mongan"
         rlink: "https://dl.acm.org/doi/pdf/10.1145/3054977.3055002?download=true"
-      - rtitle: "Python Flask Database Example (link no longer available)"
+      - rtitle: "Python Flask Database Example"
         rlink: false
   - week: "5"
     date: "1"
@@ -351,9 +351,9 @@ schedule:
     readings:
       - rtitle: "Software Testing"
         rlink: "https://ocw.mit.edu/ans7870/6/6.005/s16/classes/03-testing/"
-      - rtitle: "Python Test Cases and Github Workflows (link no longer available)"
+      - rtitle: "Python Test Cases and Github Workflows"
         rlink: false
-      - rtitle: "Python Test Cases and Code Coverage (link no longer available)"
+      - rtitle: "Python Test Cases and Code Coverage"
         rlink: false
   - week: "6"
     date: "2"
